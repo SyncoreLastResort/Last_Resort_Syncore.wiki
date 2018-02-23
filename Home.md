@@ -21,15 +21,15 @@ The player is in charge of one of this spaceships and also (when achieved in-gam
 
 >**David Tello** 
 * Role: Art 
-* Github Account: [DavidTello1](https://github.com/DavidTello1"Link to member account")
+* Github Account: [DavidTello1](https://github.com/DavidTello1)
 
 >**Joan Marín** 
 * Role: Code 
-* Github Account: [X0KA](https://github.com/X0KA"Link to member account")
+* Github Account: [X0KA](https://github.com/X0KA)
 
 >**Oriol Sabaté** 
 * Role: QA 
-* Github Account: [urisabate](https://github.com/urisabate"Link to member account")
+* Github Account: [urisabate](https://github.com/urisabate)
 
 ***
 
