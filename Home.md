@@ -17,7 +17,7 @@ The player is in charge of one of this spaceships and also (when achieved in-gam
 ## Team Members
 >**Aitor Simona** 
 * Role: Management
-* Github Account: [AitorSimona](https://github.com/AitorSimona"Link to member account")
+* Github Account: [AitorSimona]([AitorSimona](https://github.com/AitorSimona"Link to member account"))
 
 >**David Tello** 
 * Role: Art 
