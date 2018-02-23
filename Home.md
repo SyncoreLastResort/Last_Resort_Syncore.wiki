@@ -1,1 +1,46 @@
-Welcome to the Last_Resort_Syncore wiki!
+
+***
+# Syncore Project 1: Last Resort
+***
+
+## Game Title
+![The game's Title](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/lastresortgametitle.png)
+
+## Game Description
+Last Resort is an arcade shoot’em up released in 1992 by SNK.
+
+In a distant future mankind has developed the technology needed for space colonization.
+Then, a computer virus infects the main computer running human’s first space station, disrupting its automated defenses, and convincing other humans to side alongside it. The computer strikes the Earth so often that Earth’s only hope is put into some spaceships with advanced weaponry.
+
+The player is in charge of one of this spaceships and also (when achieved in-game) an indestructible drone that is a shield and a weapon at the same time. Making good use of it is key in order to succeed.
+
+## Team Members
+>**Aitor Simona** 
+* Role: Management
+* Github Account: [AitorSimona](https://github.com/AitorSimona"Link to member account")
+
+>**David Tello** 
+* Role: Art 
+* Github Account: [DavidTello1](https://github.com/DavidTello1"Link to member account")
+
+>**Joan Marín** 
+* Role: Code 
+* Github Account: [X0KA](https://github.com/X0KA"Link to member account")
+
+>**Oriol Sabaté** 
+* Role: QA 
+* Github Account: [urisabate](https://github.com/urisabate"Link to member account")
+
+***
+
+## INDEX
+
+* [General Analysis]: (https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/General-Analysis)
+* [Design]: (https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Design)
+* [UI]: (https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/UI)
+* [Audio]: (https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Audio)
+* [Art]: (https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Art)
+
+![Screenshot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/gamescreenshot.png)
+
+_Screenshot_
