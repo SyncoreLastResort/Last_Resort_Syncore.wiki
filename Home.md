@@ -23,6 +23,7 @@ _Screenshot_
 ***
 
 ## Team Members
+![TeamPhoto](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/TeamPhoto.jpg)
 >**Aitor Simona** 
 * Role: Management
 * Github Account: [AitorSimona](https://github.com/AitorSimona)
