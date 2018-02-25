@@ -7,9 +7,9 @@
 03.	[Vice - Boss 1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/3.Vice%20(Boss).ogg)	
 04.	[Stage clear (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/4.%20Stage%20clear.ogg)	
 05.	[The ruins of the metro - Stage 2 (ogg) ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/5.%20The%20ruins%20of%20the%20metro%20(stage%202).ogg)	
-06.	Tyrannical (Boss 2) 1:34 + 1:09	
-07.	Sonar (Stage 3) 1:28 + 0:59	
-08.	Cold Machine (Boss 3) 1:00 + 0:49	
+06.	[Tyrannical - Boss 2 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/6.Tyrannical%20(Boss%202).ogg)
+07.	[Sonar - Stage 3 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/7.%20Sonar%20(stage%203).ogg)	
+08.	[Cold Machine - Boss 3 (ogg))](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/8.%20Cold%20machine%20(Boss%203).ogg)	
 09.	The Melting Point (Stage 4) 1:24 + 1:09	
 10.	Dusky (Boss 4) 1:29 + 1:26	
 11.	Don't Touch Me Baby (Stage 5-1) 1:16 + 1:15	
