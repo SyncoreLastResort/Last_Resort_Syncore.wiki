@@ -3,7 +3,7 @@
 ## General Analysis ##
 
 ***
-![name](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/lastresortgametitle.png)
+![name](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/poster.jpg)
 ***
 # Genre #
 
