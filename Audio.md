@@ -2,22 +2,22 @@
 ***
 #### MUSIC
 
-[Last resort title](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/1.%20Last%20resort%20title.ogg)
-02.	Jack to the Metro (Stage 1) 	
-03.	Vice (Boss 1) 	
-04.	Stage Clear 	
-05.	The Ruins of Metro (Stage 2) 	
-06.	Tyrannical (Boss 2) 	
-07.	Sonar (Stage 3) 	
-08.	Cold Machine (Boss 3) 	
-09.	The Melting Point (Stage 4) 
-10.	Dusky (Boss 4)	
-11.	Don't Touch Me Baby (Stage 5-1) 	
-12.	Fear (Stage 5-2) 	
-13.	Legend of King (Boss 5) 	
-14.	The Sunset Sky Part II (Last Stage Clear - Ending) 	
-15.	Continue 	
-16.	Game Over 
-17.	Flower Dancing (Ranking) 
+01.	[Last Resort title (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/1.%20Last%20resort%20title.ogg)
+02.	Jack to the Metro (Stage 1) 1:39 + 1:31	
+03.	Vice (Boss 1) 0:54 + 0:43	
+04.	Stage Clear 0:07	
+05.	The Ruins of Metro (Stage 2) 1:20 + 1:04	
+06.	Tyrannical (Boss 2) 1:34 + 1:09	
+07.	Sonar (Stage 3) 1:28 + 0:59	
+08.	Cold Machine (Boss 3) 1:00 + 0:49	
+09.	The Melting Point (Stage 4) 1:24 + 1:09	
+10.	Dusky (Boss 4) 1:29 + 1:26	
+11.	Don't Touch Me Baby (Stage 5-1) 1:16 + 1:15	
+12.	Fear (Stage 5-2) 0:27 + 0:27	
+13.	Legend of King (Boss 5) 1:08 + 1:04	
+14.	The Sunset Sky Part II (Last Stage Clear - Ending) 2:29	
+15.	Continue 0:15	
+16.	Game Over 0:09	
+17.	Flower Dancing (Ranking) 0:22 + 0:22
 
 ***
