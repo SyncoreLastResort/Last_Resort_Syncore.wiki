@@ -16,8 +16,8 @@
 12.	Fear (Stage 5-2) 	
 13.	Legend of King (Boss 5) 	
 14.	The Sunset Sky Part II (Last Stage Clear - Ending) 	
-15.	Continue 0:15	
-16.	Game Over 0:09	
+15.	Continue 	
+16.	Game Over 
 17.	Flower Dancing (Ranking) 
 
 ***
