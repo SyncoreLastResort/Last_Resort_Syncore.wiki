@@ -13,11 +13,10 @@
 09.	[The melting point - Stage 4 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/9.%20Melting%20point%20(stage%204).ogg)
 10.	[Dusky - Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/10.%20Dusky%20(Boss%204).ogg)
 11.	[Don't touch me baby - Stage 5-1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/11.%20Don't%20touch%20me%20baby%20(stage%205-1).ogg)
-12.	Fear (Stage 5-2) 0:27 + 0:27	
-13.	Legend of King (Boss 5) 1:08 + 1:04	
-14.	The Sunset Sky Part II (Last Stage Clear - Ending) 2:29	
-15.	Continue 0:15	
-16.	Game Over 0:09	
-17.	Flower Dancing (Ranking) 0:22 + 0:22
-
+12.	[Fear - Stage 5-2 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/12.%20Fear%20(stage%205-2).ogg)
+13.	[Legend of King - Boss 5 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/13.%20Legend%20of%20king%20(Boss%205).ogg)	
+14.	[The Sunset sky Part II - Last stage (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/14.%20The%20Sunset%20Sky%20Part%20II%20(Last%20Stage%20Clear%20-%20Ending).ogg)
+15.	[Continue (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/15.%20Continue.ogg)	
+16.	[Game over (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/16.%20Game%20over.ogg)
+17.	[Flower dancing - Ranking (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/17.%20Flower%20Dancing%20(Ranking).ogg)
 ***
