@@ -1,7 +1,7 @@
 
 ***
-## MUSIC
-***
+#### MUSIC
+
 01.	Last Resort Title 	
 02.	Jack to the Metro (Stage 1) 	
 03.	Vice (Boss 1) 	
@@ -19,3 +19,5 @@
 15.	Continue 0:15	
 16.	Game Over 0:09	
 17.	Flower Dancing (Ranking) 
+
+***
