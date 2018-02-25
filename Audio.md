@@ -11,8 +11,8 @@
 07.	[Sonar - Stage 3 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/7.%20Sonar%20(stage%203).ogg)	
 08.	[Cold Machine - Boss 3 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/8.%20Cold%20machine%20(Boss%203).ogg)	
 09.	[The melting point - Stage 4 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/9.%20Melting%20point%20(stage%204).ogg)
-10.	[Dusky - Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/10.%20Dusky%20(Boss%204).ogg)	
-11.     [Don't touch me baby - Stage 5-1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/11.%20Don't%20touch%20me%20baby%20(stage%205-1).ogg)
+10.	[Dusky - Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/10.%20Dusky%20(Boss%204).ogg)
+11.	[Don't touch me baby - Stage 5-1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/11.%20Don't%20touch%20me%20baby%20(stage%205-1).ogg)
 12.	Fear (Stage 5-2) 0:27 + 0:27	
 13.	Legend of King (Boss 5) 1:08 + 1:04	
 14.	The Sunset Sky Part II (Last Stage Clear - Ending) 2:29	
