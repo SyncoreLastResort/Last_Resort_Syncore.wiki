@@ -3,7 +3,7 @@
 ## General Analysis ##
 
 ***
-![name](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/poster.jpg)
+![name](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/21063582430_9a3f2cb3c9_o.jpg)
 ***
 # Genre #
 
