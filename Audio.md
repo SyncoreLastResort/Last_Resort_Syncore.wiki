@@ -4,8 +4,8 @@
 
 01.	[Last Resort title (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/1.%20Last%20resort%20title.ogg)
 02.	[Jack to the metro - stage 1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/2.%20Jack%20to%20the%20metro%20(Stage%201).ogg)	
-03.	Vice (Boss 1) 0:54 + 0:43	
-04.	Stage Clear 0:07	
+03.	[Vice - Boss 1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/3.Vice%20(Boss).ogg)	
+04.	[Stage clear (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/4.%20Stage%20clear.ogg)	
 05.	The Ruins of Metro (Stage 2) 1:20 + 1:04	
 06.	Tyrannical (Boss 2) 1:34 + 1:09	
 07.	Sonar (Stage 3) 1:28 + 0:59	
