@@ -2,7 +2,7 @@
 ***
 #### MUSIC
 
-01.	[Last Resort Title](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/1.%20Last%20resort%20title.ogg)	
+[01. Last Resort Title (.ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/1.%20Last%20resort%20title.ogg)	
 02.	Jack to the Metro (Stage 1) 	
 03.	Vice (Boss 1) 	
 04.	Stage Clear 	
