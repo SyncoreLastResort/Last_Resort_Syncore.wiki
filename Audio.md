@@ -20,3 +20,5 @@
 16.	[Game over (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/16.%20Game%20over.ogg)
 17.	[Flower dancing - Ranking (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/17.%20Flower%20Dancing%20(Ranking).ogg)
 ***
+#### FX
+***
