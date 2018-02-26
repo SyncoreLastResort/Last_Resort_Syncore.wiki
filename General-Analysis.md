@@ -12,7 +12,9 @@ This is a genre where you, as the player, have to face all the enemies that appe
 
 These games are typical of arcade machines in 80's and 90's, but now, in the present their popularity have declined a lot since fall of arcade.  
 
-In this genre we can include games like **X-Multipy** and **R-Type** where, as **Last Resrot**, you have to destory a large quantity of aircrafts and giant robots in an automatically scrolling interface where you have the posibility to move   freely through the whole screen.  
+In this genre we can include games like **X-Multipy** and **R-Type** where, as **Last Resrot**, you have to destory a large quantity of aircrafts and giant robots in an automatically scrolling interface where you have the posibility to move   freely through the whole screen. 
+
+(images from rtype) 
 ***
 # A bit of history
 
