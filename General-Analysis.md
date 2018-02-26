@@ -13,4 +13,7 @@ This is a genre where you, as the player, have to face all the enemies that appe
 These games are typical of arcade machines in 80's and 90's, but now, in the present their popularity have declined a lot since fall of arcade.  
 
 In this genre we can include games like **X-Multipy** and **R-Type** where, as **Last Resrot**, you have to destory a large quantity of aircrafts and giant robots in an automatically scrolling interface where you have the posibility to move   freely through the whole screen.  
+***
+# A bit of history
 
+Last Resort was developed by **SNK** during the early 90's, and it was released in 1992 for Neo Geo, a console of SNK and probably the most powerful console in that moment.
