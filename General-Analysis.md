@@ -19,8 +19,10 @@ In this genre we can include games like **X-Multipy** and **R-Type** where, as *
 ![R-Type](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/R-Type.jpg) 
 ***
 # A bit of history
-![SNK]()
+![SNK](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/SNK_750x400.jpg)
 
-Last Resort was developed by **SNK** during the early 90's, and it was released in 1992 for Neo Geo, a console of SNK and probably the most powerful console in that moment.  
+Last Resort was developed by **SNK** during the early 90's, and it was released in 1992 for Neo Geo, a console of SNK and probably the most powerful console in that moment; arcade machines and Neo Geo CD.  
+Also, it was released later for other platforms like PlayStation 2, PlayStation Portable and Wii within a videogame compilation, **SNK Arcade Classics Vol.1**.  
+   
 
 ![Neo Geo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/gen_image_neogeo.jpg)
