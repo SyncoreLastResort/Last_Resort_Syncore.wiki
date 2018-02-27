@@ -25,7 +25,7 @@ _Screenshot of R-Type_
 ![SNK](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/SNK_750x400.jpg)  
 _SNK Logo_
 
-Last Resort was developed by **SNK** during the early 90's, and it was released in 1992 for Neo Geo, a console created by SNK and probably the most powerful console in that moment; arcade machines and Neo Geo CD.  
+Last Resort was developed by **SNK** during the early 90's, and it was released in 1992 for Neo Geo, a console created by SNK and probably the most powerful console in that moment, also arcade machines and Neo Geo CD.  
 Also, it was released later for other platforms like PlayStation 2, PlayStation Portable and Wii within a videogame compilation, **SNK Arcade Classics Vol.1**. A new version called ACA Neo Geo Last Resort has also been release for **XBOX ONE** and **PS4** produced by **Hamster Co**.  
 
 ![SNK classics](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Snk_classics.jpg)  
