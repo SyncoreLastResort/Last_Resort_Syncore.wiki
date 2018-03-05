@@ -22,7 +22,7 @@ In this genre we can include games like **X-Multipy** and **R-Type** where, as *
 _Screenshot of R-Type_
 ***
 # Technical Profile
-The game was planned to be reproduced in Neo-Geo systems, which possess the following hardware specifications:
+The game cartridge had a size of 45 mbits and was planned to be reproduced in Neo-Geo systems, which possess the following hardware specifications:
 
 ### Hardware Specs:
 
@@ -56,8 +56,9 @@ The game was planned to be reproduced in Neo-Geo systems, which possess the foll
 * Sprite maximum size: 16x512
 * 3 simultaneous scroll planes
 * 4:3 Aspect Ratio
+* Support for a 59.18 Hz output signal
 
-We should note that the neo-geo system introduced the memory cards to the market, and so made possible saving game progress.
+We should note that the neo-geo system introduced the memory cards to the market (they could store up to 8kb), and so made possible saving game progress.
 ***
 
 # A bit of history
