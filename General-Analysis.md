@@ -21,6 +21,45 @@ In this genre we can include games like **X-Multipy** and **R-Type** where, as *
 ![R-Type](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/R-Type.jpg)   
 _Screenshot of R-Type_
 ***
+# Technical Profile
+The game was planned to be reproduced in Neo-Geo systems, which possess the following hardware specifications:
+
+### Hardware Specs:
+
+* CPU: Motorola 68000 (Clock frequency-12 MHz)
+* Coprocessor: Zilog Z80 (Clock frequency-4 MHz)
+* Soundcard: Yamaha YM2610 and  Yamaha YM3016
+* GPU: A home-made unit made by SNK (different versions in each system)
+
+**1.** **In the MVS system the GPUS were:**
+
+* PRO-B0, PRO-C0, LSPC-A0 (used in the first models)
+* NEO-MGA-T, NEO-GRC (first model's revisions)
+* NEO-B1, LSPC2-A2 (posterior models revisions)1
+
+**2.** **In the AES system:**
+
+* NEO-B1, LSPC2-A216​17​
+
+**3.** **In the Neo-geo CD system:**
+
+* NEO-GRC, NEO-OFC16​17​
+* NEO-GRZ (used in the CDZ model and in some revisions of the MVS arcade)
+
+### General Graphical aspects
+
+* Original Screen Resolution: 320x224 in the NTSC system and 320x256 in PAL system
+* Colour Palette: 65.536 different colours
+* Maximum Simultaneous Colours on-screen: 4096 
+* Maximum simultaneous sprites on-screen: 380
+* Sprite minimum size: 1x2
+* Sprite maximum size: 16x512
+* 3 simultaneous scroll planes
+* 4:3 Aspect Ratio
+
+We should note that the neo-geo system introduced the memory cards to the market, and so made possible saving game progress.
+***
+
 # A bit of history
 ![SNK](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/SNK_750x400.jpg)  
 _SNK Logo_
