@@ -35,7 +35,7 @@ The game cartridge had a size of 45 mbits and was planned to be reproduced in Ne
 
 * PRO-B0, PRO-C0, LSPC-A0 (used in the first models)
 * NEO-MGA-T, NEO-GRC (first model's revisions)
-* NEO-B1, LSPC2-A2 (posterior models revisions)1
+* NEO-B1, LSPC2-A2 (posterior models revisions)
 
 **2.** **In the AES system:**
 
