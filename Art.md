@@ -1,3 +1,5 @@
+## Mood Analysis
+
 The game art mood is a mix of sci-fi, futuristic and post-apocalyptic designs.
 * In the first stage we can see inspiration from Akira's Neo Tokyo, the predominant colours in this stage are orange/red and violet.
 * In the second stage the background shows us a ruined city under the rain, blue and gray are the predominant colours.
