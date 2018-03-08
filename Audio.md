@@ -13,15 +13,19 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 
 03.	Vice - 	[Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
 
-04.	Stage Clear - [Whenever a boss is defeated](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/Boss%20defeated.jpg)	
-
+04.	Stage Clear - [When a boss is defeated](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/17.%20Boss%20defeated.jpg)
 05.	The Ruins of Metro - [Stage 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/17.%20Boss%20defeated.jpg)
 
 06.	Tyrannical - [Boss 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/05.%20Boss%202.jpg)	
-07.	Sonar - Stage 3	
-08.	Cold Machine - Boss 3	
-09.	The Melting Point - Stage 4
-10.	Dusky - Boss 4	
+
+07.	Sonar - [Stage 3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/06.%20Stage%203.jpg)
+
+08.	Cold Machine - [Boss 3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/07.%20Boss%203.jpg)
+
+09.	The Melting Point - [Stage 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/08.%20Stage%204.jpg)
+
+10.	Dusky - [Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/09.Boss%204.jpg)	
+
 11.	Don't Touch Me Baby - Stage 5 - Part I
 12.	Fear - Stage 5 - Part II
 13.	Legend of King - Boss 5	
