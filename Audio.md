@@ -1,7 +1,7 @@
 
 ***
 #### MUSIC
-00.     Neo geo 
+00.	Neo Geo
 01.	Last Resort Title 
 02.	Jack to the Metro - Stage 1	
 03.	Vice - Boss 1	
