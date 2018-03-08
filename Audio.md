@@ -1,18 +1,17 @@
 
 ***
 #### MUSIC
-00.	Neo Geo [*](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)
+Here there's the list of all the songs that sound during the game. Each of them followed by a link to a screenshot of where they sound. 
 
-![Neo Geo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)
+Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) has all the songs in .ogg format inside.  
 
-01.	Last Resort 
+00.	Neo Geo - [Neo Geo Intro](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)
 
-![Last resort](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/01.Last%20Resort%20title.jpg)
+01.	Last Resort - [Last Resort intro](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/01.Last%20Resort%20title.jpg) 
 
-02.	Jack to the Metro - Stage 1                  03.	Vice - Boss 1	
+02.	Jack to the Metro - [Stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)                  
 
-### ![stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)
-![Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
+03.	Vice - 	[Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
 
 04.	Stage Clear 	
 05.	The Ruins of Metro - Stage 2	
