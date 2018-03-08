@@ -13,9 +13,11 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 
 03.	Vice - 	[Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
 
-04.	Stage Clear 	
-05.	The Ruins of Metro - Stage 2	
-06.	Tyrannical - Boss 2	
+04.	Stage Clear - [Whenever a boss is defeated](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/Boss%20defeated.jpg)	
+
+05.	The Ruins of Metro - [Stage 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/04.%20Stage%202.jpg)	
+
+06.	Tyrannical - [Boss 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/05.%20Boss%202.jpg)	
 07.	Sonar - Stage 3	
 08.	Cold Machine - Boss 3	
 09.	The Melting Point - Stage 4
