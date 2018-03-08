@@ -8,6 +8,7 @@
 01.	Last Resort 
 
 ![Last resort](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/01.Last%20Resort%20title.jpg)
+
 02.	Jack to the Metro - Stage 1
 
 ![stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)
