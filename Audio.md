@@ -62,11 +62,11 @@ General sound effects are those that can be found in more than one level, or in 
 * 004.Shot_right 
 * 005.Death - Your ship gets hit and destroyed
 * 006.Explosion1_center - Some enemies trigger this when they are destroyed
-* 006.Explosion1_left - Some enemies trigger this when they are destroyed
-* 006.Explosion1_right - Some enemies trigger this when they are destroyed
+* 006.Explosion1_left 
+* 006.Explosion1_right
 * 007.Explosion2_center - Some enemies trigger this when they are destroyed
-* 007.Explosion2_left - Some enemies trigger this when they are destroyed
-* 007.Explosion2_right - Some enemies trigger this when they are destroyed
+* 007.Explosion2_left 
+* 007.Explosion2_right 
 * 008.Charging_shot
 * 009.Charged_shot_release
 * 010.Bomb_center
@@ -88,7 +88,7 @@ General sound effects are those that can be found in more than one level, or in 
 * 017.Homing_explosion
 * 018.Damage_upgrade
 * 019.Move_speed_upgrade
-* 020.Boss_explosion_center
+* 020.Boss_explosion_center - A boss or a big enemy is destroyed
 * 020.Boss_explosion_left
 * 020.Boss_explosion_right
 * 021.Boss_turn_on 
