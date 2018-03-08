@@ -3,7 +3,7 @@
 ## MUSIC
 Here there's the list of all the songs that sound during the game. Each of them followed by a link to a screenshot of where they sound. 
 
-Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) has all the songs in .ogg format inside.  
+In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) there are all the music samples in .ogg format.
 
 00.	Neo Geo - [Neo Geo Intro](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)
 
@@ -45,23 +45,28 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 
 These are the sound effects of the game ordered by the level they appear at. 
 
-In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Sound%20effects) you can find all the sound samples in .wav format. 
+In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Sound%20effects) you can find all the sound samples in .wav format.
+
+Note:
+There are some samples grouped in groups of 3 that have the same name, and end up with "center", "left" or "right". This samples are used for stereo sound, each sample sounds can be heard from differents directions, depending on where is what triggers them.
 
 ### General
 
-* 001.Coin_inserted
+General sound effects are those that can be found in more than one level, or in the introduction of the game. 
+
+* 001.Coin_inserted 
 * 002.Tutorial
-* 003.Cinematic
-* 004.Shot_center
-* 004.Shot_left
-* 004.Shot_right
-* 005.Death
-* 006.Explosion1_center
-* 006.Explosion1_left
-* 006.Explosion1_right
-* 007.Explosion2_center
-* 007.Explosion2_left
-* 007.Explosion2_right
+* 003.Cinematic 
+* 004.Shot_center - Player's main gun 
+* 004.Shot_left 
+* 004.Shot_right 
+* 005.Death - Your ship gets hit and destroyed
+* 006.Explosion1_center - Some enemies trigger this when they are destroyed
+* 006.Explosion1_left - Some enemies trigger this when they are destroyed
+* 006.Explosion1_right - Some enemies trigger this when they are destroyed
+* 007.Explosion2_center - Some enemies trigger this when they are destroyed
+* 007.Explosion2_left - Some enemies trigger this when they are destroyed
+* 007.Explosion2_right - Some enemies trigger this when they are destroyed
 * 008.Charging_shot
 * 009.Charged_shot_release
 * 010.Bomb_center
@@ -95,12 +100,12 @@ In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/mas
 ### Level 1
 
 
-* 101.Robot
-* 102.Flying_samurais
+* 101.Robot - An enemy makes this sound when he appears
+* 102.Flying_samurais - Spawn noise
 * 103.Car_explosion
-* 104.Tank_engine
+* 104.Tank_engine - An enemy makes this sound when he appears
 * 105.Tank_shot
-* 106.Boss1_growing
+* 106.Boss1_growing - The first boss makes this noise when he spawns
 * 107.Boss1_attack1
 * 108.Boss1_attack2
 * 109.Boss1_attack3_charge
