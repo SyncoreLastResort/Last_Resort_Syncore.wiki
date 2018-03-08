@@ -48,7 +48,7 @@ These are the sound effects of the game ordered by the level they appear at.
 In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Sound%20effects) you can find all the sound samples in .wav format.
 
 Note:
-There are some samples grouped in groups of 3 that have the same name, and end up with "center", "left" or "right". This samples are used for stereo sound, each sample sounds can be heard from differents directions, depending on where is what triggers them.
+There are some samples grouped in groups of 3 that have the same name, and end up with "center", "left" or "right". This samples are used for stereo sound, the three samples emit the same sound but each one emits it from a different direction.
 
 ### General
 
