@@ -1,6 +1,6 @@
 
 ***
-### MUSIC
+## MUSIC
 Here there's the list of all the songs that sound during the game. Each of them followed by a link to a screenshot of where they sound. 
 
 Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) has all the songs in .ogg format inside.  
@@ -41,7 +41,7 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 17.	Flower Dancing - [Top 10 score](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/16.%20Top%2010%20score.jpg) 
 
 ***
-### FX
+## FX
 
 ### General
 
