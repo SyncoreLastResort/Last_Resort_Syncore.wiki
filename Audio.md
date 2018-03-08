@@ -43,48 +43,90 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 ***
 ### FX
 
-##Level 1
+### General
 
-001. Coin inserted
-002. Tutorial
-003. Cinematic
-004. Shot - center
-004. Shot - left
-004. Shot - right
-005. Death
-006. Explosion 1 - center
-006. Explosion 1 - left
-006. Explosion 1 - right
-007. Explosion 2 - center
-007. Explosion 2 - left
-007. Explosion 2 - right
-008. Charging shot
-009. Releasing charged shot
-010. Bomb - center
-010. Bomb - left
-010. Bomb - right
-011. Fixing deathball
-012. Unfixing deathball
-013. Lasser 1 - Center
-013. Lasser 1 - Left
-013. Lasser 1 - Right
-014. Lasser 2 - Center
-014. Lasser 2 - Left
-014. Lasser 2 - Right
-015. Lasser 3 - Center
-015. Lasser 3 - Left
-015. Lasser 3 - Right
-016. Rocket launcher - fire - center
-016. Rocket launcher - fire - left
-016. Rocket launcher - fire - right
-017. Rocket launcher - exploding
-018. Damage upgrade
-019. Move speed upgrade
-020. Boss explosion - center
-020. Boss explosion - left
-020. Boss explosion - right
-021. Boss turn on 
-022. Score
-023. Score completed
-024. Movespeed downgrade
+001.Coin_inserted
+
+002.Tutorial
+
+003.Cinematic
+
+004.Shot_center
+
+004.Shot_left
+
+004.Shot_right
+
+005.Death
+
+006.Explosion1_center
+
+006.Explosion1_left
+
+006.Explosion1_right
+
+007.Explosion2_center
+
+007.Explosion2_left
+
+007.Explosion2_right
+
+008.Charging_shot
+
+009.Charged_shot_release
+
+010.Bomb_center
+
+010.Bomb_left
+
+010.Bomb_right
+
+011.Death_ball_fix
+
+012.Death_ball_unfix
+
+013.Laser1_center
+
+013.Laser1_left
+
+013.Laser1_right
+
+014.Laser2_center
+
+014.Laser2_left
+
+014.Laser2_right
+
+015.Laser3_left
+
+015.Laser3_right
+
+016.Homing_fire_center
+
+016.Homing_fire_left
+
+016.Homing_fire_right
+
+017.Homing_explosion
+
+018.Damage_upgrade
+
+019.Move_speed_upgrade
+
+020.Boss_explosion_center
+
+020.Boss_explosion_left
+
+020.Boss_explosion_right
+
+021.Boss_turn_on 
+
+022.Score_calculating
+
+023.Score_completed
+
+024.Move_speed_downgrade
+
+### Level 1
+
 ***
