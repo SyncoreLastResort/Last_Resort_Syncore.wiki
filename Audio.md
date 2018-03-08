@@ -11,7 +11,7 @@
 
 02.	Jack to the Metro - Stage 1                  03.	Vice - Boss 1	
 
-![stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)
+### ![stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)
 ![Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
 
 04.	Stage Clear 	
