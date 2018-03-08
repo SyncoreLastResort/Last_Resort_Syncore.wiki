@@ -127,6 +127,58 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 
 024.Move_speed_downgrade
 
+
 ### Level 1
+
+
+101.Robot
+
+102.Flying_samurais
+
+103.Car_explosion
+
+104.Tank_engine
+
+105.Tank_shot
+
+106.Boss1_growing
+
+107.Boss1_attack1
+
+108.Boss1_attack2
+
+109.Boss1_attack3_charge
+
+110.Boss1_attack3_fall
+
+111.Boss1_attack3_explosion
+
+
+### Level 2
+
+
+201.Kamikaze_spawn
+
+202.Kamikaze_combustion
+
+203.Ship_immersion
+
+204.Ship_emerging
+
+205.Snake_emerging
+
+206.Snake_spawn
+
+207.Snake_immersion
+
+208.Gunner
+
+209.Spidertank_fire
+
+210.Spidertank_explosion
+
+211.Boss2_attack1
+
+212.Boss2_attack2
 
 ***
