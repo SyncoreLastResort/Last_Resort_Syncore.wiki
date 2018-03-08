@@ -26,13 +26,20 @@ Also, this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/
 
 10.	Dusky - [Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/09.Boss%204.jpg)	
 
-11.	Don't Touch Me Baby - Stage 5 - Part I
-12.	Fear - Stage 5 - Part II
-13.	Legend of King - Boss 5	
-14.	The Sunset Sky Part II - Last Stage Clear | Ending	
-15.	Continue	
-16.	Game Over 	
-17.	Flower Dancing 
+11.	Don't Touch Me Baby - [Stage 5 - Part I](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/10.%20Stage%205(Part%201).jpg)
+
+12.	Fear - [Stage 5 - Part II](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/11.%20Stage%205%20(part%202).jpg)
+
+13.	Legend of King - [Boss 5	](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/12.%20Boss%205.jpg)
+
+14.	The Sunset Sky Part II - [Last Stage Clear | Ending](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/13.%20Last%20stage%20clear.jpg)	
+
+15.	Continue - [Continue screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/14.%20Continue%20screen.jpg)	
+
+16.	Game Over - [Game over screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/15.%20Game%20over.jpg) 	
+
+17.	Flower Dancing - [Top 10 score](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/16.%20Top%2010%20score.jpg) 
+
 ***
 #### FX
 ***
