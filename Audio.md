@@ -12,8 +12,8 @@
 08.	Cold Machine - Boss 3	
 09.	The Melting Point - Stage 4
 10.	Dusky - Boss 4	
-11.	Don't Touch Me Baby - Stage 5-1	
-12.	Fear - Stage 5-2
+11.	Don't Touch Me Baby - Stage 5 - Part I
+12.	Fear - Stage 5 - Part II
 13.	Legend of King - Boss 5	
 14.	The Sunset Sky Part II - Last Stage Clear | Ending	
 15.	Continue	
