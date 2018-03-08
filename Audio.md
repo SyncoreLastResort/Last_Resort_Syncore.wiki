@@ -2,6 +2,7 @@
 ***
 #### MUSIC
 00.	Neo Geo
+
 ![Neo Geo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)
 
 01.	Last Resort 
