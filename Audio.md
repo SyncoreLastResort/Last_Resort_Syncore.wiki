@@ -1,7 +1,7 @@
 
 ***
 #### MUSIC
-
+![Neo Geo Title](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg?raw=true)
 01.	[Last Resort title (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/1.%20Last%20resort%20title.ogg)
 02.	[Jack to the metro - Stage 1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/2.%20Jack%20to%20the%20metro%20(Stage%201).ogg)	
 03.	[Vice - Boss 1 (ogg)](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Music/3.Vice%20(Boss).ogg)	
