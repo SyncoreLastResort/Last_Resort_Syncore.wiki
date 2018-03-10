@@ -1,8 +1,8 @@
-##UI
+**UI**
 You can find the UI images in our repository.
 
 When you start the game, the first screen you see is NeoGeo and the Title Screen.
-![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png?raw=true)
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/Neogeo.png)
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Starting%20titles/LastResort.png?raw=true)
 
 If you don't insert a coin it will load a screen that shows a part of the gameplay.
