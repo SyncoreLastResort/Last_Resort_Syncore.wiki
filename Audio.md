@@ -91,16 +91,16 @@ General sound effects are those that can be found in more than one level, or in 
 * 020.Boss_explosion_center - A boss or a big enemy is destroyed
 * 020.Boss_explosion_left
 * 020.Boss_explosion_right
-* 021.Boss_turn_on 
-* 022.Score_calculating
+* 021.Boss_turn_on - Some bosses or big enemies trigger this sound when they move
+* 022.Score_calculating - Your score is being calculated after when the game is over
 * 023.Score_completed
 * 024.Move_speed_downgrade
 * 025.Boss_shot
-* 026.Flying_samurais
+* 026.Flying_samurais - A group of enemies makes this sound when they spawn
 * 027.Rocket_fire
 * 028.Rocket_explosion
 * 029.Bomb_fall
-* 030.Reward
+* 030.Reward 
 
 
 ### Level 1
