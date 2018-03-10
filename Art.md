@@ -10,10 +10,14 @@ This takes place in a distant future, and the earth's defenses have been overpow
 
 For concept art, the game designers took inspiration from _Akira's Neo Tokyo_ (a manga-anime series) and from other similar style games like R-Type or X-Multiply. We were not able to find any sample.
 
+![Akira's Neo-Tokyo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/NeoTokyo003.png)
+
+_Akira's Neo-Tokyo_
+
 ***
 ## SpriteSheets
 
-To gather al the spritesheets of the game we used _Winkawaks emulator_ built-in features, _Adobe's Photoshop_ and _Texture Packer_. Check all the spritesheets [**here**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets).
+To gather all the spritesheets of the game we used _Winkawaks emulator_ built-in features, _Adobe's Photoshop_ and _Texture Packer_. Check all the spritesheets [**here**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets).
 
 
 
