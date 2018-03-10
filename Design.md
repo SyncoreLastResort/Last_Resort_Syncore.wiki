@@ -4,4 +4,4 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 ***
 
-[_**Back to->General Analysis**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/General-Analysis) 
+[_**Back To->General Analysis**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/General-Analysis) 
