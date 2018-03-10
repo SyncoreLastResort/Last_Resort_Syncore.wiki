@@ -95,22 +95,26 @@ General sound effects are those that can be found in more than one level, or in 
 * 022.Score_calculating
 * 023.Score_completed
 * 024.Move_speed_downgrade
+* 025.Boss_shot
+* 026.Flying_samurais
+* 027.Rocket_fire
+* 028.Rocket_explosion
+* 029.Bomb_fall
+* 030.Reward
 
 
 ### Level 1
 
 
 * 101.Robot - An enemy makes this sound when he appears
-* 102.Flying_samurais - Spawn noise
-* 103.Car_explosion
+* 102.Car_explosion
+* 103.Tank_shot
 * 104.Tank_engine - An enemy makes this sound when he appears
-* 105.Tank_shot
+* 105.Boss1_attack2
 * 106.Boss1_growing - The first boss makes this noise when he spawns
-* 107.Boss1_attack1
-* 108.Boss1_attack2
-* 109.Boss1_attack3_charge
-* 110.Boss1_attack3_fall
-* 111.Boss1_attack3_explosion
+* 107.Boss1_attack3_explosion
+* 108.Boss1_attack3_charge
+
 
 
 ### Level 2
@@ -124,10 +128,55 @@ General sound effects are those that can be found in more than one level, or in 
 * 206.Snake_spawn
 * 207.Snake_immersion
 * 208.Gunner
-* 209.Spidertank_fire
-* 210.Spidertank_explosion
-* 211.Boss2_attack1
-* 212.Boss2_attack2
+* 209.Boss2_shield
+* 210.Boss2_attack1
+* 211.Boss2_attack2
 
-***
+### Level 3
+
+* 301.Robot_shot
+* 302.Robot_emerge
+* 303.Robot_jump
+* 304.Spawn_jump
+* 305.Battleship_emerge
+* 306.Big_box_spawn
+* 307.Big_box_closing
+* 308.Big_box_open
+* 309.Boss3_fall
+* 310.Boss3_fly
+* 311.Boss3_phase1_bomber
+* 312.Boss3_phase1_bomb
+* 313.Boss3_phase1_cannon
+* 314.Boss3_phase2_laser
+* 315.Boss3_phase2_blue_flame
+* 316.Boss3_phase2_shot
+
+### Level 4
+
+* 401.Platform_opening
+* 402.Platform_shooting
+* 403.Sphere_noise
+* 404.Sphere_shot
+* 405.Tower_emerge
+* 406.Side_glass_tower_shot
+* 407.Center_glass_tower_shot
+* 408.Boss4_3attack
+* 409.Boss4_blue_balls
+* 410.Boss4_opening_closing
+* 411.Enemy_leaving
+
+### Level 5
+
+* 501.Outside_laser
+* 502.Enemy_step
+* 503.Inside_laser
+* 504.Double_cannon
+* 505.Gate
+* 506.Torpedo
+* 507.Asteroid_spawn
+* 509.Fireball
+* 510.Boss5_laser
+* 511.Structure_destroyed
+
+
 [**_Back To->UI_**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/UI)
