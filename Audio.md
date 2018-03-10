@@ -121,14 +121,14 @@ General sound effects are those that can be found in more than one level, or in 
 
 
 * 201.Kamikaze_spawn
-* 202.Kamikaze_combustion
-* 203.Ship_immersion
-* 204.Ship_emerging
-* 205.Snake_emerging
+* 202.Kamikaze_combustion - This enemy comes at you
+* 203.Ship_immersion - Your ship goes under the water
+* 204.Ship_emerging - Your ship gets out of the water
+* 205.Snake_emerging 
 * 206.Snake_spawn
 * 207.Snake_immersion
 * 208.Gunner
-* 209.Boss2_shield
+* 209.Boss2_shield - The sound of a unit that helps this boss
 * 210.Boss2_attack1
 * 211.Boss2_attack2
 
