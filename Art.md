@@ -8,3 +8,7 @@ The game art mood is a mix of sci-fi, futuristic and post-apocalyptic designs.
 * The final stage is played in the outter-space and inside a huge spaceship. The main colours are dark-blue, grey and brown.
 
 For concept art, the game designers took inspiration from Akira, as mentioned before, and from other similar in style games like R-Type or X-Multiply.
+
+
+***
+[_**Back To->Audio**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Audio)
