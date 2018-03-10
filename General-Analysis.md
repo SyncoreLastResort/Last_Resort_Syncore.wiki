@@ -73,3 +73,7 @@ Also, it was released later for other platforms like PlayStation 2, PlayStation 
 _SNK Arcade Classics Vol.1_
 ![Neo Geo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/800px-Neo-Geo-AES-Console-Set.png)  
 _Neo Geo_
+
+***
+
+[Back to->Welcome Page](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki)
