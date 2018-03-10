@@ -39,6 +39,11 @@ When you finish the game it will load the end screen.
 
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/Game%20end/GameEnd.png)
 
+While playing the game, the UI shown in screen shows you the number of lives you have and your current score on the top left corner for Player 1 and top right for Player 2 (if there is only 1 player the UI for the second player is not shown).
+The top score is shown on the top center of the screen and has the name of the player who got the score just below it.
+The Power Bar is shown on the bottom left corner for Player 1 and on the bottom right for Player 2.
+
+![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/UI%201p%20and%202p/UI%201p.png)![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/UI%201p%20and%202p/UI%202p.png)
 
 
 [_**Back To->Design**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Design)
