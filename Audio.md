@@ -14,7 +14,7 @@ In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/mas
 03.	Vice - 	[Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
 
 04.	Stage Clear - [When a boss is defeated](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/17.%20Boss%20defeated.jpg)
-05.	The Ruins of Metro - [Stage 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/17.%20Boss%20defeated.jpg)
+05.	The Ruins of Metro - [Stage 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/04.%20Stage%202.jpg)
 
 06.	Tyrannical - [Boss 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/05.%20Boss%202.jpg)	
 
