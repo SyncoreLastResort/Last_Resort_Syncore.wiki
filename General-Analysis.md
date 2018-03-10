@@ -76,4 +76,4 @@ _Neo Geo_
 
 ***
 
-[_**Back to->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki)
+[_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki)
