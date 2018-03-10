@@ -1,5 +1,5 @@
 
-***
+
 ## MUSIC
 Here there's the list of all the songs that sound during the game. Each of them followed by a link to a screenshot of where they sound. 
 
@@ -40,7 +40,7 @@ In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/mas
 
 17.	Flower Dancing - [Top 10 score](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/16.%20Top%2010%20score.jpg) 
 
-***
+
 ## FX
 
 These are the sound effects of the game ordered by the level they appear at. 
