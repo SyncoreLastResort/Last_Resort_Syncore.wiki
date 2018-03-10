@@ -96,7 +96,7 @@ General sound effects are those that can be found in more than one level, or in 
 * 023.Score_completed
 * 024.Move_speed_downgrade
 * 025.Boss_shot
-* 026.Flying_samurais - A group of enemies makes this sound when they spawn
+* 026.Suicide_bots - A group of enemies makes this sound when they spawn
 * 027.Rocket_fire
 * 028.Rocket_explosion
 * 029.Bomb_fall
@@ -139,9 +139,9 @@ General sound effects are those that can be found in more than one level, or in 
 * 303.Robot_jump
 * 304.Spawn_jump
 * 305.Battleship_emerge
-* 306.Big_box_spawn
-* 307.Big_box_closing
-* 308.Big_box_open
+* 306.Floating_capsule_spawn
+* 307.Floating_capsule_closing
+* 308.Floating_capsule_open
 * 309.Boss3_fall
 * 310.Boss3_fly
 * 311.Boss3_phase1_bomber
@@ -153,10 +153,10 @@ General sound effects are those that can be found in more than one level, or in 
 
 ### Level 4
 
-* 401.Platform_opening
-* 402.Platform_shooting
-* 403.Sphere_noise
-* 404.Sphere_shot
+* 401.Hidden_turret_opening
+* 402.Hidden_turret_shooting
+* 403.Turret_ball_noise
+* 404.Turret_ball_shot
 * 405.Tower_emerge
 * 406.Side_glass_tower_shot
 * 407.Center_glass_tower_shot
