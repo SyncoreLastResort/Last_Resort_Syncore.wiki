@@ -167,16 +167,16 @@ General sound effects are those that can be found in more than one level, or in 
 
 ### Level 5
 
-* 501.Outside_laser
+* 501.Outside_laser - Enemy turret shoots at you
 * 502.Enemy_step
-* 503.Inside_laser
+* 503.Inside_laser - Enemy turret shoots at you
 * 504.Double_cannon
-* 505.Gate
+* 505.Gate - A gate opens to spawn enemies 
 * 506.Torpedo
 * 507.Asteroid_spawn
 * 509.Fireball
 * 510.Boss5_laser
-* 511.Structure_destroyed
+* 511.Structure_destroyed - A part of the map is destroyed
 
 
 [**_Back To->UI_**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/UI)
