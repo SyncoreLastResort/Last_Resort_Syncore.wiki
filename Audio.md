@@ -115,36 +115,36 @@ General sound effects are those that can be found in more than one level, or in 
 ### Level 2
 
 
-* 201.Kamikaze_spawn
-* 202.Kamikaze_combustion - This enemy comes at you
-* 203.Ship_immersion - Your ship goes under the water
-* 204.Ship_emerging - Your ship gets out of the water
-* 205.Snake_emerging 
-* 206.Snake_spawn
-* 207.Snake_immersion
-* 208.Gunner
-* 209.Boss2_shield - The sound of a unit that helps this boss
-* 210.Boss2_attack1
-* 211.Boss2_attack2
+* [201.Kamikaze_spawn](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/201.Kamikaze_spawn.wav)
+* [202.Kamikaze_combustion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/202.Kamikaze_combustion.wav) - This enemy comes at you
+* [203.Ship_immersion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/203.Ship_immersion.wav) - Your ship goes under the water
+* [204.Ship_emerging](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/204.Ship_emerging.wav) - Your ship gets out of the water
+* [205.Snake_emerging](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/205.Snake_emerging.wav) 
+* [206.Snake_spawn](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/206.Snake_spawn.wav)
+* [207.Snake_immersion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/207.Snake_immersion.wav)
+* [208.Gunner](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/208.Gunner.wav)
+* [209.Boss2_shield](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/209.Boss2_shield.wav) - The sound of a unit that helps this boss
+* [210.Boss2_attack1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/210.Boss2_attack1.wav)
+* [211.Boss2_attack2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/211.Boss2_attack2.WAV)
 
 ### Level 3
 
-* 301.Robot_shot
-* 302.Robot_emerge
-* 303.Robot_jump
-* 304.Spawn_jump
-* 305.Battleship_emerge
-* 306.Floating_capsule_spawn
-* 307.Floating_capsule_closing
-* 308.Floating_capsule_open
-* 309.Boss3_fall
-* 310.Boss3_fly
-* 311.Boss3_phase1_bomber
-* 312.Boss3_phase1_bomb
-* 313.Boss3_phase1_cannon
-* 314.Boss3_phase2_laser
-* 315.Boss3_phase2_blue_flame
-* 316.Boss3_phase2_shot
+* [301.Robot_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/301.Robot_shot.wav)
+* [302.Robot_emerge](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/302.Robot_emerge.wav)
+* [303.Robot_jump](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/303.Robot_jump.wav)
+* [304.Spawn_jump](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/304.Spawn_jump.wav)
+* [305.Battleship_emerge](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/305.Battleship_emerge.wav)
+* [306.Floating_capsule_spawn](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/306.Floating_capsule_spawn.wav)
+* [307.Floating_capsule_closing](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/307.Floating_capsule_closing.wav)
+* [308.Floating_capsule_open](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/308.Floating_capsule_open.wav)
+* [309.Boss3_fall](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/309.Boss3_fall.wav)
+* [310.Boss3_fly](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/310.Boss3_fly.wav)
+* [311.Boss3_phase1_bomber](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/311.Boss3_phase1_bomber.wav)
+* [312.Boss3_phase1_bomb](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/312.Boss3_phase1_bomb.wav)
+* [313.Boss3_phase1_cannon](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/313.Boss3_phase1_cannon.wav)
+* [314.Boss3_phase2_laser](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/314.Boss3_phase2_laser.wav)
+* [315.Boss3_phase2_blue_flame](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/315.Boss3_phase2_blue_flame.wav)
+* [316.Boss3_phase2_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/316.Boss3_phase2_shot.wav)
 
 ### Level 4
 
