@@ -1,6 +1,6 @@
 
 
-You can find the UI images in our repository.
+You can find the UI images in [our repository](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/UI).
 
 When you start the game, the first screen you see is NeoGeo and the Title Screen.
 
