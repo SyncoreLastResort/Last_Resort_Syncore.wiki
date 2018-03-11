@@ -13,6 +13,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 - These enemies which appears in more than one stage are put and explained in the first stage that they appear.    
 
+***
 ### Items/Power ups:
 
 | **Image** | **Name** | **Description** |
@@ -23,7 +24,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![S image](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/items_powerups/speedSprite.png)| Speed Up| This item allows you to move faster, rises your velocity|
 |![image Z](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/items_powerups/s%20inverse.png)| Speed Down| This item reduces your velocity|
 
-
+***
 ### Enemies
 ### Stage 1:
 
@@ -40,7 +41,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![Boss Stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Boss_Stage_1.gif) | Boss Stage 1 | 50 | 5000 | Final boss of stage 1, it shoots lasers, some kind of stones or iron pieces and after shooting a laser it charges to you; you can only defeat it attacking at its core |
 |![cars](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Cars.gif) | Cars | 1 | 100 | They are simply a part of the enviroment but you can get score if you destroy them |  
 
-
+***
 ### Stage 2: 
 
 | **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
@@ -54,7 +55,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![Boss2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/FinalBosslvl2.gif) | Boss Stage 2 | 50 | 5000 | Final Boss of stage 2, it has a flame thrower and no doubt to use it against you, it also shoots electricity beams and some seeker mines; it floats and scrolls thanks to its supports, placed over and below it, which keep it floating and moving; you can only defeat it attacking at its core | 
 |![hangar]()| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar. It is simply part of the enviroment |  
 
-
+***
 ### Stage 3:
 
 | **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
@@ -67,7 +68,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![miniboss](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/REDEYE.gif) | Miniboss | 50 | 2000 | The miniboss of stage 3, it moves randomly throung the screen and, when it stops moving, starts shooting lasers to your position; it is invincible while it is moving | 
 |![boss3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/FinalBosslvl3.png) | Boss Stage 3 | 80 | 6000 | Final boss of stage 3, this boss has two phases; on the first one you have to destroy its feet, which has 40 hit points and gives you 1000 of score, while it is shooting seeker missiles, bomber rockets and laser beams to you; when you destroy its feet, you have to destroy its body, which has 40 hit points more and gives you 5000 of score, while it is shooting laser beams, seeker missiles and charging against you; while it is charging to you it shoots big rounded electricity shurikens |  
 
-
+***
 ### Stage 4:
 
 | **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
@@ -79,7 +80,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![scrollingturrets](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/three%20cannons.png) | Scrolling Cannons | 50 | 2000 | These three cannons moves following you shooting laser pulses.  There are two little cannons on both sides of the main one, which has 25 hit points and gives you 500 of score each one | 
 |![boos4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/bosslvl3.png) | Boss Stage 4 | 60 | 5000 | Final boss of stage 4, this boss is a big robot who can expand forbidding you to move through some part of the screen, to defeat them you have yo destroy his main cores which are placed one in each side of him when he is expanded, every one of them has 30 hit points and provides 2500 of score; he also has other minor cores spreaded through his body, which has 1 hit point and provide 200 of score every one |
 
-
+***
 ### Final Stage:
 
 | **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
