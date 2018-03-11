@@ -42,13 +42,15 @@ When you finish the game it will load the end screen.
 
 While playing the game, the ingame UI looks like this:
 
-![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/UI%201p%20and%202p/UI%202p.png)
-In red is the Player 1 lives left and their score.
-In green is the top score and the name of the player who achieved it.
-In blue is the Player 2 lives left and their score.
-In yellow are the power bars of Player 1 (left) and Player 2 (right).
+![](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/UI/Screenshots/UI%201p%20and%202p/UI%202p.png)
+
+* In red is the Player 1 lives left and their score.
+* In green is the top score and the name of the player who achieved it.
+* In blue is the Player 2 lives left and their score.
+* In yellow are the power bars of Player 1 (left) and Player 2 (right).
 
 When playing in 1 Player mode all the UI from the second player is removed.
+
 ![](https://github.com/dusthandler/CITM_Proyecto_1/blob/master/_Sprites%20Terrassa/UI/Screenshots/UI%201p%20and%202p/UI%201p.png)
 
 
