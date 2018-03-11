@@ -51,3 +51,9 @@ _Screenshot_
 > * [UI](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/UI)
 > * [Audio](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Audio)
 > * [Art](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Art)
+
+
+***
+
+> Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for "fair use" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use."
+All content is owned by the respective creators, no copyright infringement is intended, its use is solely and strictly educational.
