@@ -61,21 +61,22 @@ General sound effects are those that can be found in more than one level, or in 
 * [007.Explosion2_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/007.Explosion2_center.WAV) - Some enemies trigger this when they are destroyed
 * [007.Explosion2_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/007.Explosion2_left.WAV) 
 * [007.Explosion2_right ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/007.Explosion2_right.WAV)
-* 008.Charging_shot
-* 009.Charged_shot_release
-* 010.Bomb_center
-* 010.Bomb_left
-* 010.Bomb_right
-* 011.Death_ball_fix
-* 012.Death_ball_unfix
-* 013.Laser1_center
-* 013.Laser1_left
-* 013.Laser1_right
-* 014.Laser2_center
-* 014.Laser2_left
-* 014.Laser2_right
-* 015.Laser3_left
-* 015.Laser3_right
+* [008.Charging_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/008.Charging_shot.wav)
+* [009.Charged_shot_release](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/009.Charged_shot_release.wav)
+* [010.Bomb_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/010.Bomb_center.WAV)
+* [010.Bomb_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/010.Bomb_left.WAV)
+* [010.Bomb_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/010.Bomb_right.WAV)
+* [011.Death_ball_fix](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/011.Death_ball_fix.wav)
+* [012.Death_ball_unfix](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/012.Death_ball_unfix.wav)
+* [013.Laser1_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/013.Laser1_Center.WAV)
+* [013.Laser1_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/013.Laser1_Left.WAV)
+* [013.Laser1_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/013.Laser1_Right.WAV)
+* [014.Laser2_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/014.Laser2_Center.WAV)
+* [014.Laser2_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/014.Laser2_Left.WAV)
+* [014.Laser2_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/014.Laser2_Right.WAV)
+* [015.Laser3_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/015.Laser3_Center.WAV)
+* [015.Laser3_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/015.Laser3_Left.WAV)
+* [015.Laser3_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/015.Laser3_Right.WAV)
 * 016.Homing_fire_center
 * 016.Homing_fire_left
 * 016.Homing_fire_right
