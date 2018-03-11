@@ -38,7 +38,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![miniboss1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/First_MiniBoss.gif) | Miniboss | 50 | 1000 | The first miniboss of the game, it places in front of you and shoot bombs which slowly pursuit you, if you do not defeat it in a time it charges against to you |
 |![tank](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Tank.gif) | Tank | 80 | 2000 | This enemy scrolls with you and keeps shooting everytime until you destory it.  It has two turrets which can be destroyed without destroying the tank; they has 40 Hit Points and provides 300 of score each one |
 |![Boss Stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Boss_Stage_1.gif) | Boss Stage 1 | 50 | 5000 | Final boss of stage 1, it shoots lasers, some kind of stones or iron pieces and after shooting a laser it charges to you; you can only defeat it attacking at its core |
-|![cars](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Cars.gif) | Cars | 1 | 100 | They are simply a part of the background but you can get score if you destroy them |  
+|![cars](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Cars.gif) | Cars | 1 | 100 | They are simply a part of the enviroment but you can get score if you destroy them |  
 
 
 ### Stage 2: 
@@ -52,9 +52,59 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![worm](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/worm.gif) | Worm Bot | 16 | 300 | This enemy seeks you and pursuit all the time, when he finds you he charges against and repeats the process until you destroy him or he autodestructs if you dodge all his charges |
 |![Minitank](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/mini-tank.gif) | Mini Tank | 17 | 500 | These enemies moves through the ground and it shoots seeker missiles to you |
 |![Boss2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/FinalBosslvl2.gif) | Boss Stage 2 | 50 | 5000 | Final Boss of stage 2, it has a flame thrower and no doubt to use it against you, it also shoots electricity beams and some seeker mines; it floats and scrolls thanks to its supports, placed over and below it, which keep it floating and moving; you can only defeat it attacking at its core | 
-|![hangar]()| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar |
+|![hangar]()| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar. It is simply part of the enviroment |  
+
+
+###Stage 3:
+
+| **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
+|--|--|--|--|--|
+|![batbot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/Spacebird.gif) | Bat Bot | 1 | 100 | A minor enemy similar to a bat, which scrolls against to you in a zig zag trajectory |
+|![robot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/scuba.gif) | Mecha | 1 | 300 | This enemy appears from the giant ship and it shoot lasers to you until you go and leave it back or you destroy it | 
+|![Jumping turret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/suicide%20mine.gif) | Jumping Mines | 2 | 200 | These enemies seek you and jump against to you position | 
+|![giant ship](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/ship.png)| Giant Ship | 50 | 1000 | A giant ship which launch mechas and shoots to you with its turrets, it emerges and submerges many times | 
+|![Shipturret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/shipminiturrets.gif) | Ship Turret | 5 | 200 | Mini turrets of the giant ship | 
+|![miniboss](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/REDEYE.gif) | Miniboss | 50 | 2000 | The miniboss of stage 3, it moves randomly throung the screen and, when it stops moving, starts shooting lasers to your position; it is invincible while it is moving | 
+|![boss3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage3/FinalBosslvl3.png) | Boss Stage 3 | 80 | 6000 | Final boss of stage 3, this boss has two phases; on the first one you have to destroy its feet, which has 40 hit points and gives you 1000 of score, while it is shooting seeker missiles, bomber rockets and laser beams to you; when you destroy its feet, you have to destroy its body, which has 40 hit points more and gives you 5000 of score, while it is shooting laser beams, seeker missiles and charging against you; while it is charging to you it shoots big rounded electricity shurikens |  
+
+
+### Stage 4:
+
+| **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
+|--|--|--|--|--|
+|![spider](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/spider.gif) | Spider Bot | 1 | 200 | This enemy moves through the floor and the roof of the stage, it shoot some little fireballs |
+|![hidden](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/cannonrock.gif) | Cannon | 3 | 500 | This cannon shoots laser beams and hides after shooting, you cannot destroy it, if it is hide|
+|![mine](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/stalkerMine.gif)| Floating Mine | 2 | 200 | These mines are spawned by seekers and gives you some power ups if you destroy them | 
+|![turretscore](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/brain.png)| Cannon's support| 80 | 1000 | This is a big ball with some cannons rounding through its longitude |
+|![scrollingturrets](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/three%20cannons.png) | Scrolling Cannons | 50 | 2000 | These three cannons moves following you shooting laser pulses.  There are two little cannons on both sides of the main one, which has 25 hit points and gives you 500 of score each one | 
+|![boos4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage4/bosslvl3.png) | Boss Stage 4 | 60 | 5000 | Final boss of stage 4, this boss is a big robot who can expand forbidding you to move through some part of the screen, to defeat them you have yo destroy his main cores which are placed one in each side of him when he is expanded, every one of them has 30 hit points and provides 2500 of score; he also has other minor cores spreaded through his body, which has 1 hit point and provide 200 of score every one |
+
+
+### Final Stage:
+
+| **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
+|--|--|--|--|--|
+|![turret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/First%20turret.gif) | Space Turret | 12 | 300 | These are little turrets placed in the front of the spaceship.
+|![capsule](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/torret5.png) | Cabin | 15 | 200 | This is part of the spaceship.
+|![turret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/torret4.png) | Missile and Laser Turrets | 15 | 300 | These turrets shoot to you seeker missiles or seeker laser balls that transform in laser beams when your position is found |
+|![titan](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/titan.gif) | Titan | 3 | 200 | These enemies are inside the spaceship, they only walk through the floor and shoot sometimes to you | 
+|![mini](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/turret2.gif) | Indoor miniturret | 7 | 300 | These turrets can be found in the spaceship, they are shooting fireballs all the time difficulting your movement | 
+|![laser](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/turret2.gif) | Indoor Laser Turret | 30 | 500 | It has almost the same appearence of miniturrets but it shoots laser beams instead of fireballs | 
+|![laser bot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/whoAreYOu.gif) | Space Bot | 5 | 200 | These robots go from the spaceship and move up and down while they are shooting laser beams to you |
+|![backturret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/torret3.png) | Big Space Cannon | 30 | 500 | This turret is placed at the back of the spaceship, and shoots five fireballs in arch in every shoot |
+|![robust](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/octopus.gif) | Octopus | 1 | 300 | These robots pursuit you through the screen | 
+|![wall](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/CannonWall.gif) | Cannon Wall | 7 | 300 | These are walls that appears in the final spaceship before the boss, you can only defeat them when their core is blue, and they will shoot you with groups of three laser pulses | 
+|![finalboss](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/finalBoss.gif) | Final Boss | 60 | 5000 | Final boss of the game, he uses his turrets to shoot seeker missiles and he shoots laser beams that split in more lasers. To defeat him you have to attack to his mouth.
+|![bossturret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/bossTurret.gif) | Final boss turrets | 3 | 200 | These turrets are in the final boss fight, shooting seeker missiles everytime |
+|![asteroids](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/asteroid.gif) | Asteroids | 1 or 3 | 100 | These asteroids will go across the screen in a random direction to difficult your movement |
+|![core](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/core.gif) | Spaceship Core | ?? | ?? | This is part of the enviroment |
+|![missile]()| Missiles | 2 | 200 | Missiles launched by the spaceship |
+|![missilelaunch]()| Missiles Launcher | ?? | ?? | Launches missiles |
+|![hangar]()| Octopus's Hangar | 75 | 500 | The hangar where octopus go from |
+|![machine]()| Spaceship Machine | 50 | 1000 | This is part of the enviroment |
 
 
 ***
 
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
+
