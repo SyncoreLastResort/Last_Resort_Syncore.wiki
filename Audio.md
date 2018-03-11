@@ -169,7 +169,7 @@ General sound effects are those that can be found in more than one level, or in 
 * [505.Gate](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/505.Gate.wav) - A gate opens to spawn enemies 
 * [506.Torpedo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/506.Torpedo.wav)
 * [507.Asteroid_spawn](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/507.Asteroid_spawn.wav)
-* [Asteroid_destruction](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/508.Asteroid_destruction.wav)
+* [508.Asteroid_destruction](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/508.Asteroid_destruction.wav)
 * [509.Fireball](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/509.Fireball.wav)
 * [510.Boss5_laser](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/510.Boss5_laser.wav)
 * [511.Structure_destroyed](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/511.Structure_destroyed.wav) - A part of the space ship is destroyed
