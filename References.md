@@ -19,3 +19,7 @@ Below we have gathered all the sites we have consulted in order to fil this Wiki
 
 
 >[**_mugenguild_**](http://mugenguild.com/forum/topics/how-disable-background-music-game-140220.0.html)
+
+***
+
+[**_Back to->Art_**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Art)
