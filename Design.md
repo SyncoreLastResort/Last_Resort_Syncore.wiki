@@ -109,8 +109,13 @@ In the future, mankind is able to colonize space. But when a computer virus take
 ***
 ### Gameplay  
 
-This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups and the shield is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also an important part of the game, each stage has its own boss, and every boss is difficult; in a boss battle you will have to shoot, dodge, block and place correctly at the same time, because appart from the boss you will have to defeat some minor enemies or seeker mines or something similar, things that make the game more difficult, more frenetic, and funnier.
+This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups and the shield is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  
 
+![gameplay]()
+
+Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also an important part of the game, each stage has its own boss, and every boss is difficult; in a boss battle you will have to shoot, dodge, block and place correctly at the same time, because appart from the boss you will have to defeat some minor enemies or seeker mines or something similar, things that make the game more difficult, more frenetic, and funnier.
+***
+![gameplay](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/gen_image3_LR.jpg)
 ***
 ### Mechanical aspects  
 
@@ -118,13 +123,25 @@ Let's see some mechanical aspects:
 
 - You can combine power ups as you want but if you want to have the most powerful weapons, powers L and H are the both you want.  If you take any power up L, H or G for first time you will get only the shield, from that you can combine them as you want. Then if you pick an L power you can shoot laser beams, if you pick an H power you can shoot two seeker missiles with a rate of fire of 2 seconds, if you pick a G power you can shoot two bombs directed to the ground and the roof with a rate of fire of 2 seconds. In order to get the full power, your first power up has to be whatever you want, the second has to be H or L and the third has to be L to be able to shoot laser pulses together with laser beams, or H to be able to shoot six seeker missiles.
 
-- 
+- All the bosses have time of autodestruct. If you don't defeat the boss in a certain time you will complete the stage automathcally.
 
+- The shield can get two kinds of power, electricity (blue) or fire (orange).
+
+- When you charge the shield to shoot it somewhere if you have the blue power the ball will rebound off the walls until the power ends; and if you have red power the ball will roll along the walls until the power ends.
+
+- The enemies which have more than one part forming them can be destroyed the whole if you destroy its core or its main part.
 ***
 
 ## Controls
 
+The controls are so easy to learn:  
+
+- Start button, to start the game  
+- Joystick, to move the ship  
+- A button, to shoot and hold it down to charge and shoot the shield  
+- B button, to block the shield on its current position
+
+![controls]()
+
 ***
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
-
-
