@@ -48,19 +48,19 @@ There are some samples grouped in groups of 3 that have the same name, and end u
 
 General sound effects are those that can be found in more than one level, or in the introduction of the game. 
 
-* 001.Coin_inserted 
-* 002.Tutorial
-* 003.Cinematic 
-* 004.Shot_center - Player's main gun 
-* 004.Shot_left 
-* 004.Shot_right 
-* 005.Death - Your ship gets hit and destroyed
-* 006.Explosion1_center - Some enemies trigger this when they are destroyed
-* 006.Explosion1_left 
-* 006.Explosion1_right
-* 007.Explosion2_center - Some enemies trigger this when they are destroyed
-* 007.Explosion2_left 
-* 007.Explosion2_right 
+* [001.Coin_inserted ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/001.Coin_inserted.wav)
+* [002.Tutorial](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/002.Tutorial.wav)
+* [003.Cinematic ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/003.Cinematic.wav)
+* [004.Shot_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/004.Shot_center.wav) - Player's main gun 
+* [004.Shot_left ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/004.Shot_left.WAV)
+* [004.Shot_right ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/004.Shot_right.WAV)
+* [005.Death](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/005.Death.wav) - Your ship gets hit and destroyed
+* [006.Explosion1_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/006.Explosion1_center.wav) - Some enemies trigger this when they are destroyed
+* [006.Explosion1_left ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/006.Explosion1_left.WAV)
+* [006.Explosion1_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/006.Explosion1_right.WAV)
+* [007.Explosion2_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/007.Explosion2_center.WAV) - Some enemies trigger this when they are destroyed
+* [007.Explosion2_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/007.Explosion2_left.WAV) 
+* [007.Explosion2_right ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/007.Explosion2_right.WAV)
 * 008.Charging_shot
 * 009.Charged_shot_release
 * 010.Bomb_center
