@@ -3,9 +3,9 @@
 ***
 
 ## MUSIC 
-This is the list of all the songs of the game, the zone or screen where they sound and a screenshot.
+This is the list of all the songs of the game, the zone or screen where they sound and a screenshot. All the songs are linked to their file in .ogg format. 
 
-In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) there are all the music samples in .ogg format.
+In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) there are all the music files.
 
 
 
@@ -37,7 +37,7 @@ In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/mas
 
 ## FX
 
-These are the sound effects of the game ordered by the level they appear at. 
+These are the sound effects of the game ordered by the level they appear at. Each sound effect is linked to his .wav file. 
 
 In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Sound%20effects) you can find all the sound samples in .wav format.
 
