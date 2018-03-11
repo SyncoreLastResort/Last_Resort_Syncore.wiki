@@ -9,7 +9,9 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 -Hit Points have been calculated with the regular gun on our ship, with no power up taken.  
 
--We haven't find the names of the enemies so we have created them.    
+-We haven't find the names of the enemies so we have created them.
+
+- These enemies which appears in more than one stage are put and explained in the first stage that they appear.    
 
 ### Items/Power ups:
 
@@ -43,7 +45,14 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 | **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
 |--|--|--|--|--|
-|![
+|![kamikaze](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/human%20enemyship.gif) | Minor Kamikaze | 1 | 100 | This enemy places in front of you and sprints against to you |
+|![kamibig](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/enemyship2.gif) | Kamikaze | 1 | 200 | It appears from the hangar ascending until it finds your position, then it sprints against to you |
+|![floating](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/rotatorPlat.gif) | Floating Turret | 2 | 300 | These turrets will be floating in front of you and shooting t you all the time |
+|![floor turret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/mini-torret.gif) | Mini Turret | 7 | 200 | These are little turrets, placed in the ground, that are shooting everytime to you |
+|![worm](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/worm.gif) | Worm Bot | 16 | 300 | This enemy seeks you and pursuit all the time, when he finds you he charges against and repeats the process until you destroy him or he autodestructs if you dodge all his charges |
+|![Minitank](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/mini-tank.gif) | Mini Tank | 17 | 500 | These enemies moves through the ground and it shoots seeker missiles to you |
+|![Boss2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/FinalBosslvl2.gif) | Boss Stage 2 | 50 | 5000 | Final Boss of stage 2, it has a flame thrower and no doubt to use it against you, it also shoots electricity beams and some seeker mines; it floats and scrolls thanks to its supports, placed over and below it, which keep it floating and moving; you can only defeat it attacking at its core | 
+|![hangar]()| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar |
 
 
 ***
