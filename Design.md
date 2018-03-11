@@ -15,6 +15,8 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 | **Image** | **Name** | **Description** |
 |-------|------|-------------|
+|image L| Laser Power Up | This item allows you to shoot lasers and laser pulses|
+|image H| Missile Power Up| This item allows you to shoot two or more missiles while you are shooting regulary|
 
 
 
