@@ -13,7 +13,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 ### Items/Power ups:
 
-|:Image:|:Name:|:Description:|
+|Image|Name|Description|
 
 
 ***
