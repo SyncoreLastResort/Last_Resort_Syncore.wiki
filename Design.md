@@ -36,8 +36,13 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![miniboss1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/First_MiniBoss.gif) | Miniboss | 50 | 1000 | The first miniboss of the game, it places in front of you and shoot bombs which slowly pursuit you, if you do not defeat it in a time it charges against to you |
 |![tank](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Tank.gif) | Tank | 80 | 2000 | This enemy scrolls with you and keeps shooting everytime until you destory it.  It has two turrets which can be destroyed without destroying the tank; they has 40 Hit Points and provides 300 of score each one |
 |![Boss Stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Boss_Stage_1.gif) | Boss Stage 1 | 50 | 5000 | Final boss of stage 1, it shoots lasers, some kind of stones or iron pieces and after shooting a laser it charges to you; you can only defeat it attacking at its core |
-|![cars](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Cars.gif) | Cars | 1 | 100 | They are simply a part of the background but you can get score if you destroy them |
+|![cars](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Cars.gif) | Cars | 1 | 100 | They are simply a part of the background but you can get score if you destroy them |  
 
+
+### Stage 2: 
+
+| **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
+|--|--|--|--|--|
 
 
 
