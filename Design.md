@@ -21,7 +21,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 | **Image** | **Name** | **Description** |
 |--|--|--|
-|![L image](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Desing/items_powerups/L_PowerUP.gif)| Laser Power Up | This item allows you to shoot lasers and laser pulses|
+|![L image](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/items_powerups/L_PowerUP.gif)| Laser Power Up | This item allows you to shoot lasers and laser pulses|
 |![H image](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/items_powerups/H_Power_Up.gif)| Missile Power Up| This item allows you to shoot two or more missiles while you are shooting regulary|
 |![G image](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/items_powerups/G_PowerUP.gif)| Bomb Power Up| This item allows you to shoot two bombs, one up and one down, while you are shooting|
 |![S image](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/items_powerups/speedSprite.png)| Speed Up| This item allows you to move faster, rises your velocity|
