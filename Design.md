@@ -55,7 +55,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![hangar]()| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar. It is simply part of the enviroment |  
 
 
-###Stage 3:
+### Stage 3:
 
 | **Enemy** | **Name** | **Hit Points** | **Score** | **Description**|
 |--|--|--|--|--|
