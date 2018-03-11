@@ -2,46 +2,36 @@
 
 ***
 
-## MUSIC
-Here there's the list of all the songs that sound during the game. Each of them followed by a link to a screenshot of where they sound. 
+## MUSIC 
+This is the list of all the songs of the game, the zone or screen where they sound and a screenshot.
 
 In this [file](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Audio/Music) there are all the music samples in .ogg format.
 
-00.	Neo Geo - [Neo Geo Intro](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)
 
-01.	Last Resort - [Last Resort intro](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/01.Last%20Resort%20title.jpg) 
 
-02.	Jack to the Metro - [Stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)                  
 
-03.	Vice - 	[Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)
 
-04.	Stage Clear - [When a boss is defeated](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/17.%20Boss%20defeated.jpg)
-05.	The Ruins of Metro - [Stage 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/04.%20Stage%202.jpg)
 
-06.	Tyrannical - [Boss 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/05.%20Boss%202.jpg)	
-
-07.	Sonar - [Stage 3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/06.%20Stage%203.jpg)
-
-08.	Cold Machine - [Boss 3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/07.%20Boss%203.jpg)
-
-09.	The Melting Point - [Stage 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/08.%20Stage%204.jpg)
-
-10.	Dusky - [Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/09.Boss%204.jpg)	
-
-11.	Don't Touch Me Baby - [Stage 5 - Part I](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/10.%20Stage%205(Part%201).jpg)
-
-12.	Fear - [Stage 5 - Part II](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/11.%20Stage%205%20(part%202).jpg)
-
-13.	Legend of King - [Boss 5	](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/12.%20Boss%205.jpg)
-
-14.	The Sunset Sky Part II - [Last Stage Clear | Ending](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/13.%20Last%20stage%20clear.jpg)	
-
-15.	Continue - [Continue screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/14.%20Continue%20screen.jpg)	
-
-16.	Game Over - [Game over screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/15.%20Game%20over.jpg) 	
-
-17.	Flower Dancing - [Top 10 score](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/16.%20Top%2010%20score.jpg) 
-
+| **Song** |**Where it sounds**| **Screenshot** |
+|--|--|--|
+|00.Neo Geo|Neo Geo intro|![Neo geo screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/00.Neo%20Geo.jpg)|
+|01.Last Resort|Last Resort intro|![Last Resort ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/01.Last%20Resort%20title.jpg)|
+|02.Jack to the Metro|Stage 1|![Stage 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/02.%20Stage%201.jpg)|
+|03.Vice|Boss 1|![Boss 1](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/03.Boss%201.jpg)|
+|04.Stage Clear|When a boss is killed|![Boss defeated](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/17.%20Boss%20defeated.jpg)|
+|05.The Ruins of Metro|Stage 2|![Stage 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/04.%20Stage%202.jpg)|
+|06.Tyrannical|Boss 2|![Boss 2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/05.%20Boss%202.jpg)|
+|07.Sonar|Stage 3|![Stage 3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/06.%20Stage%203.jpg)|
+|08.Cold Machine|Boss 3|![Boss 3](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/07.%20Boss%203.jpg)|
+|09.The Melting Point|Stage 4|![Stage 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/08.%20Stage%204.jpg)|
+|10.Dusky|Boss 4|![Boss 4](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/09.Boss%204.jpg)|
+|11.Don't Touch Me Baby|Stage 5 - Part I|![Stage 5](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/10.%20Stage%205(Part%201).jpg)|
+|12.Fear|Stage 5 - Part II|![Stage 2 ](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/11.%20Stage%205%20(part%202).jpg)|
+|13.Legend of king|Boss 5|![Boss 5](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/12.%20Boss%205.jpg)|
+|14.The Sunset Sky Part II|Last Stage Clear - Ending|![Ending](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/13.%20Last%20stage%20clear.jpg)|
+|15.Continue|Continue screen|![Continue](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/14.%20Continue%20screen.jpg)|
+|16.Game over|Game over screen|![Game over screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/15.%20Game%20over.jpg)|
+|17.Flower Dancing|Top 10 screen|![Top 10 score screen](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Screenshots/16.%20Top%2010%20score.jpg)|
 
 ***
 
