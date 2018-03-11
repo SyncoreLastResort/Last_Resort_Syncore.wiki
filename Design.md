@@ -9,7 +9,12 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 -Hit Points have been calculated with the regular gun on our ship, with no power up taken.  
 
--We haven't find the names of the enemies so we have created them.  
+-We haven't find the names of the enemies so we have created them.    
+
+### Items/Power ups:
+
+|:Image:|:Name:|:Description:|
+
 
 ***
 
