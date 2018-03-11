@@ -77,25 +77,25 @@ General sound effects are those that can be found in more than one level, or in 
 * [015.Laser3_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/015.Laser3_Center.WAV)
 * [015.Laser3_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/015.Laser3_Left.WAV)
 * [015.Laser3_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/015.Laser3_Right.WAV)
-* 016.Homing_fire_center
-* 016.Homing_fire_left
-* 016.Homing_fire_right
-* 017.Homing_explosion
-* 018.Damage_upgrade
-* 019.Move_speed_upgrade
-* 020.Boss_explosion_center - A boss or a big enemy is destroyed
-* 020.Boss_explosion_left
-* 020.Boss_explosion_right
-* 021.Boss_turn_on - Some bosses or big enemies trigger this sound when they move
-* 022.Score_calculating - Your score is being calculated after when the game is over
-* 023.Score_completed
-* 024.Move_speed_downgrade
-* 025.Boss_shot
-* 026.Suicide_bots - A group of enemies makes this sound when they spawn
-* 027.Rocket_fire
-* 028.Rocket_explosion
-* 029.Bomb_fall
-* 030.Reward 
+* [016.Homing_fire_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/016.Homing_fire_center.WAV)
+* [016.Homing_fire_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/016.Homing_fire_left.WAV)
+* [016.Homing_fire_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/016.Homing_fire_right.WAV)
+* [017.Homing_explosion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/017.Homing_explosion.wav)
+* [018.Damage_upgrade](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/018.Damage_upgrade.wav)
+* [019.Move_speed_upgrade](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/019.Move_speed_upgrade.wav)
+* [020.Boss_explosion_center](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/020.Boss_explosion_center.WAV) - A boss or a big enemy is destroyed
+* [020.Boss_explosion_left](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/020.Boss_explosion_left.WAV)
+* [020.Boss_explosion_right](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/020.Boss_explosion_right.WAV)
+* [021.Boss_turn_on](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/021.Boss_turn_on.wav) - Some bosses or big enemies trigger this sound when they move
+* [022.Score_calculating](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/022.Score_calculating.WAV) - Your score is being calculated after when the game is over
+* [023.Score_completed](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/023.Score_completed.wav)
+* [024.Move_speed_downgrade](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/024.Move_speed_downgrade.wav)
+* [025.Boss_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/025.Boss_shot.wav)
+* [026.Suicide_bots](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/026.Suicide_bots.wav) - A group of enemies makes this sound when they spawn
+* [027.Rocket_fire](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/027.Rocket_fire.wav)
+* [028.Rocket_explosion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/028.Rocket_explosion.wav)
+* [029.Bomb_fall](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/029.Bomb_fall.wav)
+* [030.Reward](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/030.Reward.WAV) 
 
 
 ### Level 1
