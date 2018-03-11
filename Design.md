@@ -53,7 +53,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![worm](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/worm.gif) | Worm Bot | 16 | 300 | This enemy seeks you and pursuit all the time, when he finds you he charges against and repeats the process until you destroy him or he autodestructs if you dodge all his charges |
 |![Minitank](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/mini-tank.gif) | Mini Tank | 17 | 500 | These enemies moves through the ground and it shoots seeker missiles to you |
 |![Boss2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/FinalBosslvl2.gif) | Boss Stage 2 | 50 | 5000 | Final Boss of stage 2, it has a flame thrower and no doubt to use it against you, it also shoots electricity beams and some seeker mines; it floats and scrolls thanks to its supports, placed over and below it, which keep it floating and moving; you can only defeat it attacking at its core | 
-|![hangar]()| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar. It is simply part of the enviroment |  
+|![hangar](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/Enemy_Spawner_Sprite.png)| Hangar's door | 10 | 500 | If you destroy it, no more Kamikaze will appear from that hangar. It is simply part of the enviroment |  
 
 ***
 ### Stage 3:
@@ -98,11 +98,11 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![finalboss](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/finalBoss.gif) | Final Boss | 60 | 5000 | Final boss of the game, he uses his turrets to shoot seeker missiles and he shoots laser beams that split in more lasers. To defeat him you have to attack to his mouth.
 |![bossturret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/bossTurret.gif) | Final boss turrets | 3 | 200 | These turrets are in the final boss fight, shooting seeker missiles everytime |
 |![asteroids](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/asteroid.gif) | Asteroids | 1 or 3 | 100 | These asteroids will go across the screen in a random direction to difficult your movement |
-|![core](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/core.gif) | Spaceship Core | ?? | ?? | This is part of the enviroment |
-|![missile]()| Missiles | 2 | 200 | Missiles launched by the spaceship |
-|![missilelaunch]()| Missiles Launcher | ?? | ?? | Launches missiles |
-|![hangar]()| Octopus's Hangar | 75 | 500 | The hangar where octopus go from |
-|![machine]()| Spaceship Machine | 50 | 1000 | This is part of the enviroment |
+|![core](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/core.gif) | Spaceship Core | 80 | 2500 | This is part of the enviroment |
+|![missile](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/missile.png)| Missiles | 2 | 200 | Missiles launched by the spaceship |
+|![missilelaunch](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/missile_spawner.png)| Missiles Launcher | ?? | ?? | Launches missiles |
+|![hangar](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/Untitled-3.png)| Octopus's Hangar | 75 | 500 | The hangar where octopus go from |
+|![machine](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/machine.png)| Spaceship Machine | 50 | 1000 | This is part of the enviroment and the spawn of the space bots, if you destoy it all space bots will be destroyed automathically |
 
 
 ***
