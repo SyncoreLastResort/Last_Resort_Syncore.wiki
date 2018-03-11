@@ -5,13 +5,13 @@ In the future, mankind is able to colonize space. But when a computer virus take
 ***
 ## Analysis of each level
 
-- There are only 5 items to pick up in the whole game, so we have put them together in one table.  
+- There is only 5 items to pick up in the whole game, so we have put them together in one table.  
 
 - Hit Points have been calculated with the regular gun on our ship, with no power up taken.  
 
 - We haven't find the names of the enemies so we have created them.
 
-- These enemies which appear in more than one stage are put and explained in the first stage that they appear.    
+- These enemies which appears in more than one stage are put and explained in the first stage that they appear.    
 
 ***
 ### Items/Power ups:
@@ -48,7 +48,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |--|--|--|--|--|
 |![kamikaze](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/human%20enemyship.gif) | Minor Kamikaze | 1 | 100 | This enemy places in front of you and sprints against to you |
 |![kamibig](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/enemyship2.gif) | Kamikaze | 1 | 200 | It appears from the hangar ascending until it finds your position, then it sprints against to you |
-|![floating](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/rotatorPlat.gif) | Floating Turret | 2 | 300 | These turrets will be floating in front of you and shooting t you all the time |
+|![floating](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/rotatorPlat.gif) | Floating Turret | 2 | 300 | These turrets will be floating in front of you and shooting at you all the time, they cannot be destroyed if the pilot is hidden inside |
 |![floor turret](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/mini-torret.gif) | Mini Turret | 7 | 200 | These are little turrets, placed in the ground, that are shooting everytime to you |
 |![worm](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/worm.gif) | Worm Bot | 16 | 300 | This enemy seeks you and pursuit all the time, when he finds you he charges against and repeats the process until you destroy him or he autodestructs if you dodge all his charges |
 |![Minitank](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage2/mini-tank.gif) | Mini Tank | 17 | 500 | These enemies moves through the ground and it shoots seeker missiles to you |
@@ -104,10 +104,12 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![hangar](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/Untitled-3.png)| Octopus's Hangar | 75 | 500 | The hangar where octopus go from |
 |![machine](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/machine.png)| Spaceship Machine | 50 | 1000 | This is part of the enviroment and the spawn of the space bots, if you destoy it all space bots will be destroyed automathically |
 
-**
-
+***
+## Gameplay and Mechanics  
+This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also
 
 ***
 
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
+
 
