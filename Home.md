@@ -2,6 +2,8 @@
 ***
 # Syncore Project 1: Last Resort
 ***
+![Syncore logo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Syncore_logo.jpg)
+_Syncore logo_
 
 ## Game Title
 ![The game's Title](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Welcome%20page/Last_Resort_Logo.png?raw=true) 
