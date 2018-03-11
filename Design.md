@@ -11,7 +11,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 - We haven't find the names of the enemies so we have created them.
 
-- These enemies which appears in more than one stage are put and explained in the first stage that they appear.    
+- These enemies which appear in more than one stage are put and explained in the first stage that they appear.    
 
 ***
 ### Items/Power ups:
