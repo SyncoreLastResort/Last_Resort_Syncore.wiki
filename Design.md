@@ -104,6 +104,8 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![hangar](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/Untitled-3.png)| Octopus's Hangar | 75 | 500 | The hangar where octopus go from |
 |![machine](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/machine.png)| Spaceship Machine | 50 | 1000 | This is part of the enviroment and the spawn of the space bots, if you destoy it all space bots will be destroyed automathically |
 
+**
+
 
 ***
 
