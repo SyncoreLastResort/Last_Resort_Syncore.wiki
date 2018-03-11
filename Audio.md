@@ -148,30 +148,30 @@ General sound effects are those that can be found in more than one level, or in 
 
 ### Level 4
 
-* 401.Hidden_turret_opening
-* 402.Hidden_turret_shooting
-* 403.Turret_ball_noise
-* 404.Turret_ball_shot
-* 405.Tower_emerge
-* 406.Side_glass_tower_shot
-* 407.Center_glass_tower_shot
-* 408.Boss4_3attack
-* 409.Boss4_blue_balls
-* 410.Boss4_opening_closing
-* 411.Enemy_leaving
+* [401.Hidden_turret_opening](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/401.Hidden_turret_opening.wav)
+* [402.Hidden_turret_shooting](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/402.Hidden_turret_shooting.wav)
+* [403.Turret_ball_noise](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/403.Turret_ball_noise.wav)
+* [404.Turret_ball_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/404.Turret_ball_shot.wav)
+* [405.Tower_emerge](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/405.Tower_emerge.wav)
+* [406.Side_glass_tower_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/406.Side_glass_tower_shot.wav)
+* [407.Center_glass_tower_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/407.Center_glass_tower_shot.wav)
+* [408.Boss4_3attack](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/408.Boss4_3attack.wav)
+* [409.Boss4_blue_balls](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/409.Boss4_blue_balls.wav)
+* [410.Boss4_opening_closing](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/410.Boss4_opening_closing.wav)
+* [411.Enemy_leaving](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/411.Enemy_leaving.wav)
 
 ### Level 5
 
-* 501.Outside_laser - Enemy turret shoots at you
-* 502.Enemy_step
-* 503.Inside_laser - Enemy turret shoots at you
-* 504.Double_cannon
-* 505.Gate - A gate opens to spawn enemies 
-* 506.Torpedo
-* 507.Asteroid_spawn
-* 509.Fireball
-* 510.Boss5_laser
-* 511.Structure_destroyed - A part of the map is destroyed
+* [501.Outside_laser](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/501.Outside_laser.wav) - Enemy turret shoots at you
+* [502.Enemy_step](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/502.Enemy_step.wav)
+* [503.Inside_laser](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/503.Inside_laser.wav) - Enemy turret shoots at you
+* [504.Double_cannon](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/504.Double_cannon.wav)
+* [505.Gate](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/505.Gate.wav) - A gate opens to spawn enemies 
+* [506.Torpedo](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/506.Torpedo.wav)
+* [507.Asteroid_spawn](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/507.Asteroid_spawn.wav)
+* [509.Fireball](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/509.Fireball.wav)
+* [510.Boss5_laser](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/510.Boss5_laser.wav)
+* [511.Structure_destroyed](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/511.Structure_destroyed.wav) - A part of the space ship is destroyed
 
 
 [**_Back To->UI_**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/UI)
