@@ -101,14 +101,14 @@ General sound effects are those that can be found in more than one level, or in 
 ### Level 1
 
 
-* 101.Robot - An enemy makes this sound when he appears
-* 102.Car_explosion
-* 103.Tank_shot
-* 104.Tank_engine - An enemy makes this sound when he appears
-* 105.Boss1_attack2
-* 106.Boss1_growing - The first boss makes this noise when he spawns
-* 107.Boss1_attack3_explosion
-* 108.Boss1_attack3_charge
+* [101.Robot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/101.Robot.wav) - An enemy makes this sound when he appears
+* [102.Car_explosion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/102.Car_explosion.wav)
+* [103.Tank_shot](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/103.Tank_shot.wav)
+* [104.Tank_engine](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/104.Tank_Engine.wav) - An enemy makes this sound when he appears
+* [105.Boss1_attack2](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/105.Boss1_attack2.wav)
+* [106.Boss1_growing](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/106.Boss1_Growing.wav) - The first boss makes this noise when he spawns
+* [107.Boss1_attack3_explosion](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/107.Boss1_attack3_explosion.wav)
+* [108.Boss1_attack3_charge](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Audio/Sound%20effects/108.Boss1_attack3_charge.wav)
 
 
 
