@@ -5,7 +5,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 ***
 ## Analysis of each level
 
-- There is only 5 items to pick up in the whole game, so we have put them together in one table.  
+- There are only 5 items to pick up in the whole game, so we have put them together in one table.  
 
 - Hit Points have been calculated with the regular gun on our ship, with no power up taken.  
 
