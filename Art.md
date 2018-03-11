@@ -48,7 +48,7 @@ To gather all the spritesheets of the game we used _Winkawaks emulator_ built-in
 > **Check all Level 4 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_4)
 
 
-* The final stage is played in the outter-space and inside a huge spaceship. The main colours are dark-blue, grey and 
+* The final stage is played in the outer-space and inside a huge spaceship. The main colours are dark-blue, grey and 
 brown.
 
 > **Check all Level 5 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_5)
