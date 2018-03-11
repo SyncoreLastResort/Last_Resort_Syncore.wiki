@@ -3,6 +3,9 @@
 In the future, mankind is able to colonize space. But when a computer virus takes over the main computer of a colony and starts sending powerful robots to exterminate the human race, the only hope for humanity is in hands of the pilots of advanced spaceships.
 
 ***
+
+![poster](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Last_Resort_-_1992_-_SNK_Corporation%20(1).jpg)
+
 ## Analysis of each level
 
 - There is only 5 items to pick up in the whole game, so we have put them together in one table.  
@@ -111,7 +114,7 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups and the shield is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  
 
-![gameplay]()
+![gameplay](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/lresort011.png)
 
 Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also an important part of the game, each stage has its own boss, and every boss is difficult; in a boss battle you will have to shoot, dodge, block and place correctly at the same time, because appart from the boss you will have to defeat some minor enemies or seeker mines or something similar, things that make the game more difficult, more frenetic, and funnier.
 ***
@@ -141,7 +144,7 @@ The controls are so easy to learn:
 - A button, to shoot and hold it down to charge and shoot the shield  
 - B button, to block the shield on its current position
 
-![controls]()
+![controls](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/Controls/Last_Resort_-_1992_-_SNK_Corporation.jpg)
 
 ***
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
