@@ -3,5 +3,11 @@
 In the future, mankind is able to colonize space. But when a computer virus takes over the main computer of a colony and starts sending powerful robots to exterminate the human race, the only hope for humanity is in hands of the pilots of advanced spaceships.
 
 ***
+###Analysis of each level
+-There is only 5 items to pick up in the whole game, so we have put them together in one table.
+-Hit Points have been calculated with the regular gun on our ship, with no power up taken.
+-We haven't find the names of the enemies so we have created them.
+
+***
 
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
