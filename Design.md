@@ -3,7 +3,7 @@
 In the future, mankind is able to colonize space. But when a computer virus takes over the main computer of a colony and starts sending powerful robots to exterminate the human race, the only hope for humanity is in hands of the pilots of advanced spaceships.
 
 ***
-### Analysis of each level
+## Analysis of each level
 
 -There is only 5 items to pick up in the whole game, so we have put them together in one table.  
 
@@ -22,6 +22,12 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![image Z](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/items_powerups/s%20inverse.png)| Speed Down| This item reduces your velocity|
 
 
+### Enemies
+### Stage 1:
+
+| **Image** | **Name** | **Hit Points** | **Score** | **Description**|
+|--|--|--|--|--|
+|![wasp](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage1/Wasp.gif)| Wasp | 1 | 100 | The minor enemy of the game, it appears scrolling opposite to you |
 
 
 
