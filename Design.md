@@ -137,6 +137,8 @@ Let's see some mechanical aspects:
 
 ## Controls
 
+![controls](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/Controls/Last_Resort_-_1992_-_SNK_Corporation.jpg)
+
 The controls are so easy to learn:  
 
 - Start button, to start the game  
@@ -144,7 +146,6 @@ The controls are so easy to learn:
 - A button, to shoot and hold it down to charge and shoot the shield  
 - B button, to block the shield on its current position
 
-![controls](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Design/Controls/Last_Resort_-_1992_-_SNK_Corporation.jpg)
 
 ***
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
