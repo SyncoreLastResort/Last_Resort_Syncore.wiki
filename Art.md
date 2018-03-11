@@ -17,9 +17,11 @@ _Akira's Neo-Tokyo_
 ***
 ## SpriteSheets
 
-To gather all the spritesheets of the game we used _Winkawaks emulator_ built-in features, _Adobe's Photoshop_ and _Texture Packer_. Check all the spritesheets [**here**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets).
+To gather all the spritesheets of the game we used _Winkawaks emulator_ built-in features, _Adobe's Photoshop_ and _Texture Packer_. The spritesheets are divided in three categories, which are the following.
 
-
+* [**General**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/General)
+* [**Levels**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels)
+* [**UI**](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/UI)
 
 
 ***
@@ -28,16 +30,29 @@ To gather all the spritesheets of the game we used _Winkawaks emulator_ built-in
 
 * In the first stage we can see inspiration from _Akira's Neo Tokyo_, the predominant colours in this stage are orange/red and violet.
 
-> **Check Level 2's spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Sprites_Level2)
+> **Check all Level 1 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_1)
 
 
 * In the second stage the background shows us a ruined city under the rain, blue and gray are the predominant colours.
 
-> **Check Level 3's spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Sprites_Level3)
+> **Check all Level 2 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_2)
 
 
 * The third stage starts inside a cave with water in the lower side and then changes to what it looks like an underground base. Here the main colours are gray and brown with some blue and orange as secondary colours in each part.
+
+> **Check all Level 3 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_3)
+
+
 * The fourth stage takes part in a base where everything is grey, orange and brown.
-* The final stage is played in the outter-space and inside a huge spaceship. The main colours are dark-blue, grey and brown.
+
+> **Check all Level 4 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_4)
+
+
+* The final stage is played in the outter-space and inside a huge spaceship. The main colours are dark-blue, grey and 
+brown.
+
+> **Check all Level 5 spritesheets** [_**here**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/tree/master/docs/Wiki/Spritesheets/Levels/Level_5)
+
+
 ***
 [_**Back To->Audio**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki/Audio)
