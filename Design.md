@@ -106,14 +106,25 @@ In the future, mankind is able to colonize space. But when a computer virus take
 
 ***
 ## Gameplay and Mechanics 
+***
+### Gameplay  
 
-### Gameplay 
-This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also an important part of the game, each stage has its own boss, and every boss is difficult; in a boss battle you will have to shoot, dodge, block and place correctly at the same time, because appart from the boss you will have to defeat some minor enemies or seeker mines or something similar, things that make the game more difficult, more frenetic, and funnier.
+This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups and the shield is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also an important part of the game, each stage has its own boss, and every boss is difficult; in a boss battle you will have to shoot, dodge, block and place correctly at the same time, because appart from the boss you will have to defeat some minor enemies or seeker mines or something similar, things that make the game more difficult, more frenetic, and funnier.
 
-### Mechanical aspects
+***
+### Mechanical aspects  
+
+Let's see some mechanical aspects:
+
+- You can combine power ups as you want but if you want to have the most powerful weapons, powers L and H are the both you want.  If you take any power up L, H or G for first time you will get only the shield, from that you can combine them as you want. Then if you pick an L power you can shoot laser beams, if you pick an H power you can shoot two seeker missiles with a rate of fire of 2 seconds, if you pick a G power you can shoot two bombs directed to the ground and the roof with a rate of fire of 2 seconds. In order to get the full power, your first power up has to be whatever you want, the second has to be H or L and the third has to be L to be able to shoot laser pulses together with laser beams, or H to be able to shoot six seeker missiles.
+
+- 
 
 ***
 
+## Controls
+
+***
 [_**Back To->Welcome Page**_](https://github.com/SyncoreLastResort/Last_Resort_Syncore/wiki) 
 
 
