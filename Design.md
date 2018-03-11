@@ -105,8 +105,12 @@ In the future, mankind is able to colonize space. But when a computer virus take
 |![machine](https://github.com/SyncoreLastResort/Last_Resort_Syncore/blob/master/docs/Wiki/Gifs%20for%20design/stage5/machine.png)| Spaceship Machine | 50 | 1000 | This is part of the enviroment and the spawn of the space bots, if you destoy it all space bots will be destroyed automathically |
 
 ***
-## Gameplay and Mechanics  
-This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also
+## Gameplay and Mechanics 
+
+### Gameplay 
+This is a game which the player have to shoot and destroy all the enemies he is able to, and dodge all the attacks thrown against him. The use of power ups is strictly recommended, if you try to complete the game with any power up, probably you will not even pass the first stage.  Power ups gives the player more powerful weapons like missiles, bombs or laser beams and it will make it easier to beat all the stages with all respective bosses. Also, the accumulation of power ups is an essential piece of the game, you can combine powers L and H to get more powerful shoots and abilities, power G only provides you a bomb launcher and it cannot be combined with anyone else.  Picking speed ups may be a good or a bad idea depening on the player, if you take too many speed ups the game will become a hell; the enemies become faster together with you, and it makes the game more frenetic; sometimes is better to pick a speed down to calm down a little. The bosses are also an important part of the game, each stage has its own boss, and every boss is difficult; in a boss battle you will have to shoot, dodge, block and place correctly at the same time, because appart from the boss you will have to defeat some minor enemies or seeker mines or something similar, things that make the game more difficult, more frenetic, and funnier.
+
+### Mechanical aspects
 
 ***
 
